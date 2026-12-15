@@ -1,0 +1,19 @@
+---
+import { categoryLabel } from '../consts';
+import { fmtDate, isoDate } from '../lib';
+const { post } = Astro.props;
+const d = post.data;
+---
+<article class="card">
+  <p class="meta">
+    <a class="cat" href={`/categories/${d.category}/`}>{categoryLabel(d.category)}</a>
+    <time datetime={isoDate(d.pubDate)}>{fmtDate(d.pubDate)}</time>
+  </p>
+  <h3><a href={`/posts/${post.id}/`}>{d.title}</a></h3>
+  <p class="summary">{d.summary}</p>
+  {d.tags.length > 0 && (
+    <ul class="tags" aria-label="標籤">
+      {d.tags.map((t: string) => <li>#{t}</li>)}
+    </ul>
+  )}
+</article>

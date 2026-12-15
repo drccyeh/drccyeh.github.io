@@ -1,0 +1,44 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { SITE, CATEGORIES } from '../../consts';
+import { getPosts, abs } from '../../lib';
+import { personLd, websiteLd } from '../../schema';
+
+const posts = await getPosts();
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    websiteLd,
+    personLd,
+    {
+      '@type': 'CollectionPage',
+      url: `${SITE.url}/posts/`,
+      name: '所有衛教文章',
+      inLanguage: SITE.lang,
+      isPartOf: { '@id': websiteLd['@id'] },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: posts.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(`/posts/${p.id}/`), name: p.data.title })),
+      },
+    },
+  ],
+};
+---
+<Base title="所有衛教文章" description="嘉琪醫師的所有衛教文章，依分類整理。" jsonLd={jsonLd}>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="kicker">衛教文章</p>
+      <h1>所有衛教文章</h1>
+      <p class="lead">共 {posts.length} 篇，新的在前面。</p>
+      <ul class="chips" aria-label="分類">
+        {CATEGORIES.map((c) => <li><a href={`/categories/${c.key}/`}>{c.label}</a></li>)}
+      </ul>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap grid">
+      {posts.map((p) => <PostCard post={p} />)}
+    </div>
+  </section>
+</Base>

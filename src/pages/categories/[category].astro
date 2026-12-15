@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { SITE, CATEGORIES } from '../../consts';
+import { getPosts } from '../../lib';
+import { websiteLd, personLd } from '../../schema';
+
+export async function getStaticPaths() {
+  return CATEGORIES.map((c) => ({ params: { category: c.key }, props: { cat: c } }));
+}
+const { cat } = Astro.props;
+const posts = (await getPosts()).filter((p) => p.data.category === cat.key);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [websiteLd, personLd, { '@type': 'CollectionPage', name: cat.label, url: `${SITE.url}/categories/${cat.key}/`, inLanguage: SITE.lang, isPartOf: { '@id': websiteLd['@id'] } }],
+};
+---
+<Base title={cat.label} description={`${cat.label}：${cat.note}。嘉琪醫師的衛教文章。`} jsonLd={jsonLd}>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="kicker">分類</p>
+      <h1>{cat.label}</h1>
+      <p class="lead">{cat.note}，共 {posts.length} 篇。</p>
+      <ul class="chips" aria-label="其他分類">
+        {CATEGORIES.map((c) => <li><a href={`/categories/${c.key}/`} aria-current={c.key === cat.key ? 'page' : undefined}>{c.label}</a></li>)}
+      </ul>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap grid">
+      {posts.length ? posts.map((p) => <PostCard post={p} />) : <p>這個分類還沒有文章。</p>}
+    </div>
+  </section>
+</Base>

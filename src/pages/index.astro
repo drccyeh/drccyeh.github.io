@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { SITE, CATEGORIES } from '../consts';
+import { getPosts } from '../lib';
+import { personLd, websiteLd } from '../schema';
+
+const posts = await getPosts();
+const latest = posts.slice(0, 6);
+const counts = Object.fromEntries(CATEGORIES.map((c) => [c.key, posts.filter((p) => p.data.category === c.key).length]));
+const jsonLd = { '@context': 'https://schema.org', '@graph': [websiteLd, personLd] };
+---
+<Base jsonLd={jsonLd}>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="kicker">家庭醫學科專科醫師 葉嘉琪</p>
+        <h1><span class="en">{SITE.enName}</span>{SITE.zhName}</h1>
+        <p class="lead">我在醫院做健康檢查與預防保健，也到企業提供職場健康服務。這裡是我的隨手記，用好懂的話寫下健康的事。</p>
+        <p class="actions">
+          <a class="btn" href="/posts/">看所有衛教文章</a>
+          <a class="btn ghost" href="/about/">認識我</a>
+        </p>
+      </div>
+      <figure class="hero-photo">
+        <img src="/images/portrait-square.jpg" width="640" height="640" alt="葉嘉琪醫師的形象照" loading="eager" />
+        <svg class="leaf l1" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 35C5 17 17 5 35 5c0 18-12 30-30 30z"/></svg>
+        <svg class="leaf l2" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 35C5 17 17 5 35 5c0 18-12 30-30 30z"/></svg>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>最新衛教文章</h2>
+      <div class="grid">
+        {latest.map((p) => <PostCard post={p} />)}
+      </div>
+      <p><a class="more" href="/posts/">所有衛教文章 →</a></p>
+    </div>
+  </section>
+
+  <section class="band alt">
+    <div class="wrap">
+      <h2>文章分類</h2>
+      <ul class="cats">
+        {CATEGORIES.map((c) => (
+          <li>
+            <a href={`/categories/${c.key}/`}>
+              <strong>{c.label}</strong>
+              <span>{c.note}</span>
+              <em>{counts[c.key]} 篇</em>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, AUTHOR } from '../consts';
+import { personLd, websiteLd } from '../schema';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    websiteLd,
+    personLd,
+    {
+      '@type': 'ProfilePage',
+      '@id': `${SITE.url}/about/#page`,
+      url: `${SITE.url}/about/`,
+      name: '葉嘉琪醫師介紹',
+      inLanguage: SITE.lang,
+      isPartOf: { '@id': websiteLd['@id'] },
+      mainEntity: { '@id': personLd['@id'] },
+    },
+  ],
+};
+const half = Math.ceil(AUTHOR.otherTraining.length / 2);
+---
+<Base title="醫師介紹" description={`葉嘉琪醫師介紹：${AUTHOR.jobTitle}、${AUTHOR.boardCertifications[1]}。現任與專長、學歷、經歷與專科資格。`} jsonLd={jsonLd}>
+  <section class="about-hero">
+    <div class="wrap about-grid">
+      <figure class="portrait">
+        <img src="/images/portrait.jpg" width="720" height="1080" alt="葉嘉琪醫師穿著白袍的形象照" loading="eager" />
+      </figure>
+      <div>
+        <p class="kicker">醫師介紹</p>
+        <h1>葉嘉琪 醫師</h1>
+        <p class="lead">{AUTHOR.boardCertifications.join('・')}</p>
+        <p>我是家庭醫學科專科醫師，也具有安寧緩和醫學科專科醫師資格。目前在台北醫學大學附設醫院預防醫學暨社區醫學部擔任兼任主治醫師，同時是中華職業醫學會合作的臨場服務醫師，到多家企業提供職場健康服務。</p>
+        <p>我常以「家庭醫學科嘉琪醫師」的名字在 <a href="https://vocus.cc/salon/drliviasmemos" rel="me">vocus</a> 寫健康衛教文章，之後會陸續搬到這個網站。</p>
+        <p class="orcid">ORCID：<a href={`https://orcid.org/${AUTHOR.orcid}`} rel="me">{AUTHOR.orcid}</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap facts">
+      <section class="fact" aria-labelledby="h-now">
+        <h2 id="h-now">現任</h2>
+        <ul>{AUTHOR.current.map((x) => <li>{x}</li>)}</ul>
+      </section>
+      <section class="fact" aria-labelledby="h-skill">
+        <h2 id="h-skill">專長</h2>
+        <ul class="pills">{AUTHOR.specialties.map((x) => <li>{x}</li>)}</ul>
+      </section>
+      <section class="fact" aria-labelledby="h-edu">
+        <h2 id="h-edu">學歷</h2>
+        <ul>{AUTHOR.education.map((x) => <li>{x}</li>)}</ul>
+      </section>
+      <section class="fact" aria-labelledby="h-exp">
+        <h2 id="h-exp">經歷</h2>
+        <ul>{AUTHOR.experience.map((x) => <li>{x}</li>)}</ul>
+      </section>
+      <section class="fact" aria-labelledby="h-cert">
+        <h2 id="h-cert">專科資格</h2>
+        <ul>{AUTHOR.boardCertifications.map((x) => <li>{x}</li>)}</ul>
+      </section>
+      <section class="fact wide" aria-labelledby="h-train">
+        <h2 id="h-train">其他訓練與資格</h2>
+        <div class="cols">
+          <ul>{AUTHOR.otherTraining.slice(0, half).map((x) => <li>{x}</li>)}</ul>
+          <ul>{AUTHOR.otherTraining.slice(half).map((x) => <li>{x}</li>)}</ul>
+        </div>
+      </section>
+    </div>
+    <p class="wrap small">本站文章為一般健康衛教，不能取代醫師的個別診療。</p>
+  </section>
+</Base>
