@@ -1,6 +1,6 @@
 // 網站基本資料。改這裡，全站會一起更新。
 export const SITE = {
-  url: 'https://drccyeh.github.io', // 買好 drccyeh.com 後改回 https://drccyeh.com
+  url: 'https://drccyeh.com',
   name: "Dr. Livia's Memos 嘉琪醫師隨手記",
   enName: "Dr. Livia's Memos",
   zhName: '嘉琪醫師隨手記',

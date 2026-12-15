@@ -1,4 +1,4 @@
-# Dr. Livia's Memos 嘉琪醫師隨手記（drccyeh.github.io，之後改 drccyeh.com）
+# Dr. Livia's Memos 嘉琪醫師隨手記（drccyeh.com）
 
 用 Astro 做的靜態網站：每一頁在建置時就產生完整 HTML，AI 和搜尋引擎不用執行程式就讀得到內容。
 

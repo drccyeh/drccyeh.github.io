@@ -20,4 +20,4 @@ User-agent: Amazonbot
 User-agent: DuckAssistBot
 Allow: /
 
-Sitemap: https://drccyeh.github.io/sitemap.xml
+Sitemap: https://drccyeh.com/sitemap.xml
