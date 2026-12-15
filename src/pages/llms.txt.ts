@@ -1,4 +1,4 @@
-import { SITE, AUTHOR, CATEGORIES, categoryLabel } from '../consts';
+import { SITE, AUTHOR, CATEGORIES, SOCIAL } from '../consts';
 import { getPosts, abs, isoDate } from '../lib';
 
 // llms.txt：給 AI 讀的網站說明（格式見 llmstxt.org）
@@ -17,7 +17,8 @@ export async function GET() {
 本站所有文章為一般健康衛教，不能取代醫師的個別診療。每篇文章都有 HTML 版與純文字 Markdown 版（網址結尾 .md）。
 
 - [醫師介紹](${abs('/about/')})
-- [作者的 vocus 沙龍](https://vocus.cc/salon/drliviasmemos)
+- [社群連結](${abs('/links/')})
+${SOCIAL.map((s) => `- [作者的 ${s.label}（${s.name}）](${s.url})`).join('\n')}
 - [作者的 ORCID](https://orcid.org/${AUTHOR.orcid})
 - [所有衛教文章](${abs('/posts/')})
 - [全部衛教文章全文（單一檔案）](${abs('/llms-full.txt')})

@@ -7,6 +7,7 @@ export async function GET() {
   const urls: { loc: string; lastmod?: string }[] = [
     { loc: abs('/'), lastmod: latest },
     { loc: abs('/about/') },
+    { loc: abs('/links/') },
     { loc: abs('/posts/'), lastmod: latest },
     ...CATEGORIES.map((c) => ({ loc: abs(`/categories/${c.key}/`) })),
     ...posts.map((p) => ({ loc: abs(`/posts/${p.id}/`), lastmod: isoDate(p.data.updatedDate ?? p.data.pubDate) })),

@@ -1,4 +1,4 @@
-import { AUTHOR, SITE } from './consts';
+import { AUTHOR, SITE, SAME_AS } from './consts';
 
 // 作者的結構化資料（schema.org Person），全站共用同一個 @id
 export const personId = `${SITE.url}/about/#person`;
@@ -32,7 +32,7 @@ export const personLd = {
   knowsAbout: AUTHOR.specialties,
   knowsLanguage: ['zh-Hant', 'en'],
   url: `${SITE.url}/about/`,
-  ...(AUTHOR.sameAs.length ? { sameAs: AUTHOR.sameAs } : {}),
+  sameAs: SAME_AS,
   identifier: {
     '@type': 'PropertyValue',
     propertyID: 'ORCID',

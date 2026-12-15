@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, SOCIAL } from '../consts';
+import { personLd, websiteLd } from '../schema';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    websiteLd,
+    personLd,
+    {
+      '@type': 'ProfilePage',
+      '@id': `${SITE.url}/links/#page`,
+      url: `${SITE.url}/links/`,
+      name: '葉嘉琪醫師的社群連結',
+      inLanguage: SITE.lang,
+      isPartOf: { '@id': websiteLd['@id'] },
+      mainEntity: { '@id': personLd['@id'] },
+      significantLink: SOCIAL.map((s) => s.url),
+    },
+  ],
+};
+---
+<Base title="社群連結" description="葉嘉琪醫師（嘉琪醫師）的 Facebook、Instagram、Threads 與 vocus 沙龍。" jsonLd={jsonLd}>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="kicker">社群連結</p>
+      <h1>在其他地方找到我</h1>
+      <p class="lead">除了這個網站，我也在這些地方分享健康衛教。</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <ul class="social">
+        {SOCIAL.map((s) => (
+          <li>
+            <a href={s.url} rel="me noopener" target="_blank">
+              {s.key === 'facebook' && (
+                <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.6 21v-7.3h2.5l.4-2.9h-2.9V9c0-.8.3-1.4 1.5-1.4h1.5V5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.1H8.2v2.9h2.5V21z"/></svg></span>
+              )}
+              {s.key === 'instagram' && (
+                <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span>
+              )}
+              {s.key === 'threads' && (
+                <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="3.6"/><path d="M15.6 9.5v3.6c0 1.4.9 2.3 2.1 2.3s2.1-.9 2.1-2.8V12a7.8 7.8 0 1 0-3 6.2"/></svg></span>
+              )}
+              {s.key === 'vocus' && <span class="icon text" aria-hidden="true">vocus</span>}
+              <span>
+                <strong>{s.label}</strong>
+                <span class="name">{s.name}</span>
+                <span class="go">前往 →<span class="skip">（另開新視窗）</span></span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

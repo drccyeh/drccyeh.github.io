@@ -37,8 +37,18 @@ export const AUTHOR = {
     '一般醫學研習',
   ],
   orcid: '0000-0002-8960-0461', // 使用者給的 ORCID iD
-  sameAs: ['https://vocus.cc/salon/drliviasmemos', 'https://orcid.org/0000-0002-8960-0461'] as string[], // vocus 沙龍、ORCID 等外部個人頁
 };
+
+// 社群連結：網址照使用者給的（2026-12-15）。icon 對應 /links/ 頁面的圖示
+export const SOCIAL = [
+  { key: 'facebook', label: 'Facebook', name: '麻醫家醫的健康小窩', url: 'https://www.facebook.com/share/17W55nDYmK/?mibextid=wwXIfr' },
+  { key: 'instagram', label: 'Instagram', name: '@dr_ccyeh', url: 'https://www.instagram.com/dr_ccyeh/' },
+  { key: 'threads', label: 'Threads', name: '@dr_ccyeh', url: 'https://www.threads.com/@dr_ccyeh' },
+  { key: 'vocus', label: 'vocus', name: '家庭醫學科嘉琪醫師', url: 'https://vocus.cc/salon/drliviasmemos' },
+] as const;
+
+// vocus 沙龍、社群帳號、ORCID 等外部個人頁（給 schema.org sameAs）
+export const SAME_AS: string[] = [...SOCIAL.map((s) => s.url), `https://orcid.org/${AUTHOR.orcid}`];
 
 // 文章分類：key 用在網址，label 是顯示的中文名稱
 export const CATEGORIES = [
