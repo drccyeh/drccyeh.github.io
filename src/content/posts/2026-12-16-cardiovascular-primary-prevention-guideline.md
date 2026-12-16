@@ -162,7 +162,7 @@ originalUrl: "https://vocus.cc/article/6b21d866fd897800012fa655"
 
 ![阿斯匹靈不是人人都需要：40 歲及以下、超過 40 歲、超過 70 歲的建議](/images/posts/2026-12-16-cardiovascular-primary-prevention-guideline/5.webp)
 
-為什麼這麼保守？阿斯匹靈能減少一些心肌梗塞，但同時增加<strong>腸胃道出血和顱外出血</strong>。在現在大家普遍有吃 statin、血壓藥的情況下，近年的試驗看到的好處很小、甚至沒有，整體來說是「勉強打平」。
+為什麼這麼保守？阿斯匹靈能減少一些心肌梗塞，但同時增加<strong>腸胃道出血和顱內出血</strong>。在現在大家普遍有吃 statin、血壓藥的情況下，近年的試驗看到的好處很小、甚至沒有，整體來說是「勉強打平」。
 
 ## 提醒
 
