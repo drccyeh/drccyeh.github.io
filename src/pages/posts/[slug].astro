@@ -89,7 +89,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [websiteLd, personL
           {d.tags.length > 0 && (
             <ul class="tags" aria-label="標籤">{d.tags.map((t) => <li>#{t}</li>)}</ul>
           )}
-          {d.originalUrl && <p class="small">本文原刊於 vocus「家庭醫學科嘉琪醫師」：<a href={d.originalUrl}>原文連結</a>。</p>}
+          {/* 開站（2026-12-15）前發佈的寫「原刊於」，之後的寫「同步刊於」 */}
+          {d.originalUrl && <p class="small">本文{d.pubDate >= new Date('2026-12-15') ? '同步' : '原'}刊於 vocus「家庭醫學科嘉琪醫師」：<a href={d.originalUrl}>原文連結</a>。</p>}
           <p class="small">本文為一般健康衛教，不能取代醫師的個別診療。身體不適請就醫。</p>
         </footer>
       </div>
