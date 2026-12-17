@@ -40,7 +40,7 @@ originalUrl: "https://vocus.cc/article/6b21d866fd897800012fa655"
 
 [2026 最新膽固醇治療指引與健保新制：你的「壞膽固醇」該降到多少？](/posts/2026-08-05-cholesterol-guideline-nhi/)
 
-[2026 最新高血脂治療指引出爐！帶您看懂報告中的「壞膽固醇」密碼](https://vocus.cc/article/69ba4069fd897800014fdb87)
+[2026 最新高血脂治療指引出爐！帶您看懂報告中的「壞膽固醇」密碼](/posts/2026-03-18-dyslipidemia-guideline-2026/)
 
 ## 計算機算不到的「風險加重因子」
 
@@ -116,7 +116,7 @@ originalUrl: "https://vocus.cc/article/6b21d866fd897800012fa655"
 - <strong>鈉</strong>：每天少於<strong>2,300 毫克</strong>（約 5.8 公克鹽，差不多一茶匙）；想把血壓控制得更好，理想是少於<strong>1,500 毫克</strong>（約 3.8 公克鹽）
 - <strong>含添加糖的飲料和食物</strong>：要限制
 
-[【2026 飲食新革命】吃出健康也護地球！台美指南雙核心重點](https://vocus.cc/article/69a7bf76fd89780001532b84)
+[【2026 飲食新革命】吃出健康也護地球！台美指南雙核心重點](/posts/2026-03-04-dietary-guidelines-taiwan-us/)
 
 ### 運動
 

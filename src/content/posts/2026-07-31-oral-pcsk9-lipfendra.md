@@ -10,7 +10,7 @@ originalUrl: "https://vocus.cc/article/6a63003efd8978000125b0bd"
 
 嘉琪醫師聊過好多次<strong>膽固醇</strong>，最近又有新知識，趕快來看一看！
 
-[2026 最新高血脂治療指引出爐！帶您看懂報告中的「壞膽固醇」密碼](https://vocus.cc/article/69ba4069fd897800014fdb87)
+[2026 最新高血脂治療指引出爐！帶您看懂報告中的「壞膽固醇」密碼](/posts/2026-03-18-dyslipidemia-guideline-2026/)
 
 [Leqvio（Inclisiran）降血脂新選擇｜半年一針，穩定壞膽固醇](https://vocus.cc/article/6809855dfd89780001639a01)
 

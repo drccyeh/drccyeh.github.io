@@ -18,7 +18,7 @@ originalUrl: "https://vocus.cc/article/6a727af9fd897800014871c7"
 
 日前衛生福利部中央健康保險署已公告修訂「藥品給付規定」第 2 節「心臟血管及腎臟藥物」，<strong>新制將自 2026 年（民國 115 年）9 月 1 日起正式生效</strong>。我們今天合併<strong>2026 最新版血脂治療指引（2026 ACC/AHA Guideline on the Management of Dyslipidemia）</strong>，帶你初步認識這次的大異動<strong>。</strong>
 
-[2026 最新高血脂治療指引出爐！帶您看懂報告中的「壞膽固醇」密碼](https://vocus.cc/article/69ba4069fd897800014fdb87)
+[2026 最新高血脂治療指引出爐！帶您看懂報告中的「壞膽固醇」密碼](/posts/2026-03-18-dyslipidemia-guideline-2026/)
 
 ---
 
