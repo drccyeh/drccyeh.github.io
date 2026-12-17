@@ -50,8 +50,6 @@ originalUrl: "https://vocus.cc/article/69d88fa9fd89780001ddd68d"
 
 臨床上，建議健康的成年人每日<strong>至少睡眠 7 個小時</strong>。讓我們今晚就從「放下手機」開始，好好為自己的身體充飽電吧！
 
-![睡眠時數與癌症關聯性：五個守護健康的關鍵重點](/images/posts/2026-04-10-sleep-duration-cancer/1.webp)
-
 ---
 
 ### 參考資料
