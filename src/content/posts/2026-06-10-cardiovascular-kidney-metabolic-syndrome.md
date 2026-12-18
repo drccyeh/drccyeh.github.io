@@ -96,7 +96,7 @@ CKM症候群很多時候是「悄悄進展」的——第1、2、3期的患者�
 
 [告別「肝」苦！2026 脂肪肝治療新紀元：從 MASLD 到 Wegovy 的逆襲](/posts/2026-05-13-masld-mash-wegovy/)
 
-[【WHO最新指引】減重神藥 GLP-1 是萬靈丹嗎？世界衛生組織發布首份全球使用指南](https://vocus.cc/article/69324238fd89780001f1e8ab)
+[【WHO最新指引】減重神藥 GLP-1 是萬靈丹嗎？世界衛生組織發布首份全球使用指南](/posts/2025-12-06-who-glp1-obesity-guideline/)
 
 ## 結論
 

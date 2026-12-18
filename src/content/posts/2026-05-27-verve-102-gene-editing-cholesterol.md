@@ -16,7 +16,7 @@ originalUrl: "https://vocus.cc/article/6a163accfd8978000185c6c9"
 
 [<<Leqvio（Inclisiran）降血脂新選擇｜半年一針，穩定壞膽固醇>>](https://vocus.cc/article/6809855dfd89780001639a01)
 
-[<<降膽固醇怕肌肉痠痛？新型口服藥「寧脂德 (Nilemdo)」>>](https://vocus.cc/article/69439eb2fd89780001803b3d)
+[<<降膽固醇怕肌肉痠痛？新型口服藥「寧脂德 (Nilemdo)」>>](/posts/2025-12-20-bempedoic-acid-nilemdo/)
 
 ---
 

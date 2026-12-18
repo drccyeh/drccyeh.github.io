@@ -14,7 +14,7 @@ originalUrl: "https://vocus.cc/article/6a30b1e4fd897800010c21fd"
 
 然而，這種拆掉隔板、毫無隱私的設計，真的能成為職場不法侵害的防彈衣嗎？這是職場的安衛師及護理師問我的問題，結合實證與台灣現行的法規，我們一起來看看！
 
-[<strong><<</strong>企業必看！職場霸凌零容忍時代來臨：當「職場霸凌」不再只是道德問題<strong>>></strong>](https://vocus.cc/article/68f4b149fd8978000164abaa)
+[<strong><<</strong>企業必看！職場霸凌零容忍時代來臨：當「職場霸凌」不再只是道德問題<strong>>></strong>](/posts/2025-10-20-workplace-bullying-zero-tolerance/)
 
 ## 空間的兩難：陽光底下的霸凌 vs. 暗處的陰謀
 

@@ -70,9 +70,9 @@ BMI（身體質量指數）雖然是初步篩檢工具，但它有局限性。�
 - 運動策略：減重族群建議每週進行 250-300 分鐘以上的中高強度運動。阻力訓練不可或缺，以維持代謝率與肌肉量。
 - 醫療介入：若飲食運動效果不彰，且 BMI ≥ 27 併發共病，或 BMI ≥ 30，可諮詢醫師使用<strong>合法的減重藥物（如新一代腸泌素）</strong>。重度肥胖者（BMI ≥ 35 或嚴重併發症）可評估<strong>減重手術。</strong>
 
-[減重 28.7%！禮來 Retatrutide 第三期解盲：效果堪比縮胃手術！](https://vocus.cc/article/693e392efd89780001344f1c)
+[減重 28.7%！禮來 Retatrutide 第三期解盲：效果堪比縮胃手術！](/posts/2025-12-16-retatrutide-phase3-weight-loss/)
 
-[【WHO最新指引】減重神藥 GLP-1 是萬靈丹嗎？世界衛生組織發布首份全球使用指南](https://vocus.cc/article/69324238fd89780001f1e8ab)
+[【WHO最新指引】減重神藥 GLP-1 是萬靈丹嗎？世界衛生組織發布首份全球使用指南](/posts/2025-12-06-who-glp1-obesity-guideline/)
 
 [減重新藥來襲，雙重腸泌素Tirzepatide (Mounjaro)](https://vocus.cc/article/676b5f95fd89780001a6b6bb)
 

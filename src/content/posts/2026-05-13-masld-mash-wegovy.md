@@ -31,7 +31,7 @@ AASLD 近年的指引更新，最大的亮點就是「正名運動」與「去�
 - <strong>MASLD（Metabolic Dysfunction-Associated Steatotic Liver Disease，代謝性脂肪肝病）：</strong>取代了舊有的 NAFLD。新的診斷標準更直觀，只要有肝臟脂肪堆積，且合併<strong>至少一項心血管代謝風險因子</strong>（如體重過重/肥胖、第二型糖尿病、高血壓或血脂異常），就能確診。這強調了脂肪肝其實是一種「全身性代謝疾病」。
 - <strong>MASH（Metabolic Dysfunction-Associated Steatohepatitis，代謝性脂肪肝炎）：</strong>取代了舊有的 NASH。這是 MASLD 的進階惡化版，代表肝臟不僅有脂肪，還出現了發炎細胞浸潤與肝細胞損傷，是導致肝纖維化的高風險階段。
 
-[腹部超音波照出「脂肪肝」怎麼辦？認識MASLD：代謝功能失調相關脂肪性肝病](https://vocus.cc/article/68f83fe7fd8978000129f948)
+[腹部超音波照出「脂肪肝」怎麼辦？認識MASLD：代謝功能失調相關脂肪性肝病](/posts/2025-10-22-fatty-liver-masld/)
 
 ---
 

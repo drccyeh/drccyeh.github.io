@@ -12,7 +12,7 @@ originalUrl: "https://vocus.cc/article/69ba4069fd897800014fdb87"
 
 近日，<strong>美國心臟病學會（ACC）與美國心臟協會（AHA）等權威機構聯合發布了最新的「2026 年血脂異常管理指引」（2026 ACC/AHA Guideline on the Management of Dyslipidemia）</strong>。我們之前聊過很多次高膽固醇以及治療藥物，這份指引帶來了許多觀念上的翻新，今天就來帶大家劃重點，並教您如何正確解讀健檢報告中的各項血脂指標！
 
-[降膽固醇怕肌肉痠痛？新型口服藥「寧脂德 (Nilemdo)」](https://vocus.cc/article/69439eb2fd89780001803b3d)
+[降膽固醇怕肌肉痠痛？新型口服藥「寧脂德 (Nilemdo)」](/posts/2025-12-20-bempedoic-acid-nilemdo/)
 
 [Leqvio（Inclisiran）降血脂新選擇｜半年一針，穩定壞膽固醇](https://vocus.cc/article/6809855dfd89780001639a01)
 

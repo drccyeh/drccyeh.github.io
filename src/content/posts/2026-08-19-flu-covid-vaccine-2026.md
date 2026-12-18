@@ -29,11 +29,11 @@ originalUrl: "https://vocus.cc/article/6a84eebafd89780001408ac5"
 >
 > 台灣今年公費提供的「加強型」疫苗，指的是<strong>佐劑型（FLUAD）</strong>或<strong>高劑量型（Efluelda/菲優達）</strong>，皆以「提升高齡者保護力」為目標。
 
-[流感防禦新兵：Efluelda 高劑量流感疫苗！](https://vocus.cc/article/6923c827fd8978000177a7f6)
+[流感防禦新兵：Efluelda 高劑量流感疫苗！](/posts/2025-11-25-efluelda-high-dose-flu-vaccine/)
 
 <em>部份醫療院所提供自費四價選項、鼻噴劑劑型，可依自身考量和醫師評估施打！</em>
 
-[告別針頭恐懼！鼻噴式流感疫苗 FluMist，迎接流感季的新選擇](https://vocus.cc/article/68b7cfbdfd89780001822717)
+[告別針頭恐懼！鼻噴式流感疫苗 FluMist，迎接流感季的新選擇](/posts/2025-09-03-flumist-nasal-flu-vaccine/)
 
 ### 2. 未來新選擇：mRNA 流感疫苗 mRNA-1010 (Mflusiva)
 

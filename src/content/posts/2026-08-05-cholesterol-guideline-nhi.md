@@ -97,7 +97,7 @@ AHA 指引也採用類似邏輯，針對未發生心血管疾病的 30 至 79 �
 
 1. <strong>PCSK9 單株抗體（如 alirocumab、evolocumab）</strong>：給藥方式：每 2–4 週皮下注射一次。效果：可額外降低 LDL-C 約 45%–64%，顯著降低心肌梗塞與中風風險。
 2. <strong>siRNA 針劑（inclisiran, Leqvio）</strong>：給藥方式：小分子干擾 RNA 技術，打完前兩劑後，每半年只需施打一次。效果：可降低 LDL-C 約 48%–52%，方便性極高。[Leqvio（Inclisiran）降血脂新選擇｜半年一針，穩定壞膽固醇](/posts/2026-07-31-oral-pcsk9-lipfendra/)
-3. <strong>ATP Citrate Lyase 抑制劑（bempedoic acid, Nilemdo）</strong>：給藥方式：口服藥物。效果：作用於 statin 上游，較不易引發肌肉痠痛，單獨使用可降 LDL-C 約 21%–24%，極適合 statin 不耐受的病人。[降膽固醇怕肌肉痠痛？新型口服藥「寧脂德 (Nilemdo)」](https://vocus.cc/article/69439eb2fd89780001803b3d)
+3. <strong>ATP Citrate Lyase 抑制劑（bempedoic acid, Nilemdo）</strong>：給藥方式：口服藥物。效果：作用於 statin 上游，較不易引發肌肉痠痛，單獨使用可降 LDL-C 約 21%–24%，極適合 statin 不耐受的病人。[降膽固醇怕肌肉痠痛？新型口服藥「寧脂德 (Nilemdo)」](/posts/2025-12-20-bempedoic-acid-nilemdo/)
 
 <em>（註：以上新型藥物健保給付多集中於極高/非常高風險或家族性高膽固醇血症，一般族群使用需符合特定條件或自費。）</em>
 

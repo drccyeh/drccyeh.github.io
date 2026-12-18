@@ -104,7 +104,7 @@ originalUrl: "https://vocus.cc/article/6b21d866fd897800012fa655"
 - 糖化血色素目標一般是<strong>< 7%</strong>（非懷孕成人），血壓目標<strong>< 130/80</strong>。
 - 如果 PREVENT 估算的 10 年心血管風險<strong>≥ 7.5%</strong>，建議使用<strong>SGLT2 抑制劑或 GLP-1 類藥物</strong>。
 
-[【2026 糖尿病照護全攻略】從控制目標到最新趨勢，一次看懂 ADA 最新糖尿病照護指引](https://vocus.cc/article/693c23fffd89780001a95556)；近日會再更新2027的！
+[【2026 糖尿病照護全攻略】從控制目標到最新趨勢，一次看懂 ADA 最新糖尿病照護指引](/posts/2025-12-13-ada-diabetes-standards-2026/)；近日會再更新2027的！
 
 ## 生活習慣：基本功，也有幾個新說法
 

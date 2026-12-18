@@ -8,7 +8,7 @@ medical: true
 originalUrl: "https://vocus.cc/article/6b18f64bfd897800015da4b7"
 ---
 
-去年 12 月，我寫過一篇[〈減重 28.7%！禮來 Retatrutide 第三期解盲：效果堪比縮胃手術！〉](https://vocus.cc/article/693e392efd89780001344f1c)，介紹禮來（Eli Lilly）三重受體激動劑 <strong>Retatrutide</strong>。一年過去，這顆被稱為「三G」的新藥又往前走了好幾步：
+去年 12 月，我寫過一篇[〈減重 28.7%！禮來 Retatrutide 第三期解盲：效果堪比縮胃手術！〉](/posts/2025-12-16-retatrutide-phase3-weight-loss/)，介紹禮來（Eli Lilly）三重受體激動劑 <strong>Retatrutide</strong>。一年過去，這顆被稱為「三G」的新藥又往前走了好幾步：
 
 - <strong>2026 年 9 月</strong>：第三期主試驗 <strong>TRIUMPH-1</strong> 完整結果刊登在《新英格蘭醫學期刊》（NEJM）。
 - <strong>2026 年 12 月 7 日</strong>：禮來公布 <strong>TRIUMPH-5</strong> 解盲結果。這是 Retatrutide 和自家「減重王」Tirzepatide（猛健樂 Mounjaro／Zepbound）的<strong>正面對決</strong>，結果 Retatrutide 勝出。

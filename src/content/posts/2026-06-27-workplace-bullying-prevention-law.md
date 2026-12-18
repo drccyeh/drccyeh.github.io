@@ -14,7 +14,7 @@ originalUrl: "https://vocus.cc/article/6a3cb5eefd897800014a293f"
 
 問的好，因為<strong>不法侵害防治</strong>也是職場醫護重視的<strong>職場健康議題</strong>，雖然法規相關還是交給專業法律人，但我們職場醫護也必要注意同仁們的<strong>身心健康</strong>。再者，調查委員會的外部專業人士也包含了我們醫師，所以嘉琪醫師從去年就很認真在念書啊！來聊聊吧！
 
-[<<企業必看！職場霸凌零容忍時代來臨：當「職場霸凌」不再只是道德問題>>](https://vocus.cc/article/68f4b149fd8978000164abaa)
+[<<企業必看！職場霸凌零容忍時代來臨：當「職場霸凌」不再只是道德問題>>](/posts/2025-10-20-workplace-bullying-zero-tolerance/)
 
 [<<辦公室設計竟是隱形壓力源？開放式空間真的能減少「職場不法侵害」嗎？>>](/posts/2026-06-17-open-office-workplace-violence/)
 
