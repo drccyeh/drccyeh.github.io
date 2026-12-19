@@ -26,15 +26,15 @@ originalUrl: "https://vocus.cc/article/6878419ffd897800017b125d"
     - [兒童發展篩檢：及早發現，把握黃金介入期](https://vocus.cc/article/67720bb1fd897800016e42e6)
     - [念書筆記：我的孩子說話卡卡的？認識兒童口吃與應對方法](https://vocus.cc/article/6806e6b4fd897800011dcdff)
     - [令人心驚膽顫的喘氣聲：哮吼(Croup)](https://vocus.cc/article/68187bc0fd89780001d1c7ee)
-    - [念書筆記：孩童熱痙攣](https://vocus.cc/article/67344b2efd89780001dc7a77)
+    - [念書筆記：孩童熱痙攣](/posts/2024-11-13-febrile-seizure-children/)
     - [造成急診壅塞的兇手之一：諾羅病毒](https://vocus.cc/article/67be8376fd8978000124a6b7)
     - [腸病毒拉警報！](https://vocus.cc/article/685bf085fd8978000111d936)
   - 安寧療護
-    - [「翩然」歸去，淺談安寧療護與安樂死](https://vocus.cc/article/67622501fd89780001e14c03)
+    - [「翩然」歸去，淺談安寧療護與安樂死](/posts/2024-12-18-hospice-care-euthanasia/)
 - <strong>常見疾病處理</strong>： 感冒、腸胃炎、高血壓、糖尿病、氣喘、過敏、皮膚問題、簡單的骨骼肌肉痠痛等等，這些生活中最常見的疾病，家醫科醫師都能為您診斷與治療。
   - 肥胖與脂肪肝
-    - [念書筆記：肥胖症與現代治療](https://vocus.cc/article/66a0e7affd89780001ef9258)
-    - [減重新藥來襲，雙重腸泌素Tirzepatide (Mounjaro)](https://vocus.cc/article/676b5f95fd89780001a6b6bb)
+    - [念書筆記：肥胖症與現代治療](/posts/2024-07-24-obesity-modern-treatment/)
+    - [減重新藥來襲，雙重腸泌素Tirzepatide (Mounjaro)](/posts/2024-12-25-tirzepatide-mounjaro/)
     - [什麼是脂肪肝？你該知道的現代文明病](https://vocus.cc/article/67f60640fd897800016465fc)
   - 三高議題
     - [紅麴降血脂的科學證據與安全性解析](https://vocus.cc/article/67903544fd89780001ca4b5b)
@@ -43,7 +43,7 @@ originalUrl: "https://vocus.cc/article/6878419ffd897800017b125d"
     - [Leqvio（Inclisiran）降血脂新選擇｜半年一針，穩定壞膽固醇](https://vocus.cc/article/6809855dfd89780001639a01)
   - 失眠
     - [老年失眠與處置：如何改善睡眠品質](https://vocus.cc/article/67e34ddcfd89780001322f24)
-    - [你有好好睡覺嗎？-淺談失眠](https://vocus.cc/article/66c590c6fd89780001fd1eec)
+    - [你有好好睡覺嗎？-淺談失眠](/posts/2024-08-21-insomnia-sleep-tips/)
   - 甲狀腺疾病
     - [認識您的「脖子大事」：甲狀腺健康](https://vocus.cc/article/67fda3bdfd8978000190bcdd)
   - 皮膚問題
@@ -56,16 +56,16 @@ originalUrl: "https://vocus.cc/article/6878419ffd897800017b125d"
     - [水腫只是小事？當心隱藏的健康警訊！](https://vocus.cc/article/67eb389efd89780001cac89b)
     - [你的尿尿也有泡泡嗎？別慌！泡沫尿不一定是腎臟出問題！](/posts/2025-07-08-foamy-urine-proteinuria/)
   - 婦產科
-    - [念書筆記：多囊性卵巢症候群](https://vocus.cc/article/6762791efd89780001e7033a)
+    - [念書筆記：多囊性卵巢症候群](/posts/2024-12-19-polycystic-ovary-syndrome/)
 - <strong>預防保健</strong>： 疫苗接種、健康檢查、癌症篩檢、健康諮詢、戒菸、減重、飲食運動建議等，都是家醫科的重要工作內容。我們強調「<strong>預防勝於治療</strong>」，希望幫助大家保持健康，減少生病的機會。
   - 健康檢查：
     - [成人健檢](/posts/2023-09-25-adult-health-checkup/)
     - [揪出隱形殺手：認識「低劑量電腦斷層（LDCT）」肺癌篩檢](https://vocus.cc/article/67ecc75cfd8978000120b2bf)
     - [擁抱健康，遠離癌症：國健署擴大五癌篩檢服務(2025)](https://vocus.cc/article/6837c641fd89780001463265)
   - 疫苗注射：
-    - [幼兒疫苗注射](https://vocus.cc/article/65e7fcf1fd8978000133ea87)
-    - [傳染性高的麻疹、德國麻疹及腮腺炎，MMR疫苗能有效預防](https://vocus.cc/article/65efab9bfd89780001f6bf55)
-    - [念書筆記：帶狀疱疹防治實務](https://vocus.cc/article/66b32495fd89780001e6a519)
+    - [幼兒疫苗注射](/posts/2024-03-06-infant-vaccination-guide/)
+    - [傳染性高的麻疹、德國麻疹及腮腺炎，MMR疫苗能有效預防](/posts/2024-03-12-mmr-vaccine-measles/)
+    - [念書筆記：帶狀疱疹防治實務](/posts/2024-08-07-herpes-zoster-prevention/)
     - [帶狀疱疹後神經痛：為何如此令人困擾？](https://vocus.cc/article/677c7ce5fd8978000177af5a)
     - [流感疫苗：為什麼每年都該接種？完整指南一次看！](https://vocus.cc/article/67a03b91fd89780001157e7e)
     - [呼吸道融合病毒（RSV）預防大作戰](https://vocus.cc/article/67b9223efd89780001ac748f)
@@ -80,13 +80,13 @@ originalUrl: "https://vocus.cc/article/6878419ffd897800017b125d"
 目前，我的工作重心主要在<strong>勞工健檢</strong>和<strong>企業臨場服務</strong>。這兩個領域都與預防醫學和職場健康促進息息相關：
 
 - <strong>勞工健檢</strong>： 根據法規，雇主需定期為員工安排健康檢查。作為家醫科醫師，我們負責執行這些檢查，包括基本的身體評估、問診、報告判讀，並針對檢查結果提供個人化的健康建議，幫助勞工了解自己的健康狀況，及早發現潛在問題。
-  - [勞工體檢做什麼？該怎麼看體檢報告？](https://vocus.cc/article/660237bcfd89780001f212ae)
+  - [勞工體檢做什麼？該怎麼看體檢報告？](/posts/2024-03-26-worker-health-checkup-report/)
 - <strong>企業臨場服務</strong>： 這是近年來台灣政府大力推動的職場健康保護模式。我們會定期駐點或到訪企業，直接為員工提供健康諮詢、衛教宣導，協助企業進行職業病預防、建立健康管理制度，甚至在緊急情況下提供協助。這讓我們有機會更深入地了解勞工的工作環境和需求，提供更具針對性的健康服務。
   - [現代人通病：當心「過負荷」壓垮你的健康！](https://vocus.cc/article/68477854fd897800015df770)
   - [保護自己，遠離人因工程危害：辦公室同仁必讀！](https://vocus.cc/article/6844dfa3fd89780001d3e629)
   - [職場零容忍：你我必須了解的職場不法侵害](/posts/2025-07-15-workplace-violence-zero-tolerance/)
-  - [上課筆記：職業安全衛生法規架構及內涵](https://vocus.cc/article/66a0f1c6fd89780001f07b4e)
-  - [台灣現行勞工臨場服務：保障勞工健康的重要一環](https://vocus.cc/article/675943c5fd897800010b2245)
+  - [上課筆記：職業安全衛生法規架構及內涵](/posts/2024-07-25-occupational-safety-health-law/)
+  - [台灣現行勞工臨場服務：保障勞工健康的重要一環](/posts/2024-12-11-onsite-occupational-health-service/)
 
 ---
 

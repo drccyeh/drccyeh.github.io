@@ -18,7 +18,7 @@ originalUrl: "https://vocus.cc/article/6a571305fd897800014408c2"
 
 ## 安寧善終，不等於安樂死
 
-[<<](https://vocus.cc/article/67622501fd89780001e14c03)[「翩然」歸去，淺談安寧療護與安樂死](https://vocus.cc/article/67622501fd89780001e14c03)[>>](https://vocus.cc/article/67622501fd89780001e14c03)
+[<<](/posts/2024-12-18-hospice-care-euthanasia/)[「翩然」歸去，淺談安寧療護與安樂死](/posts/2024-12-18-hospice-care-euthanasia/)[>>](/posts/2024-12-18-hospice-care-euthanasia/)
 
 許多人將「安寧善終」與「安樂死」混為一談，其實兩者完全不同。目前台灣已有<strong>《安寧緩和醫療條例》及《病人自主權利法》</strong>。
 

@@ -59,7 +59,7 @@ MASLD 是一種可逆轉的疾病，治療的核心策略是「<strong>從生活
   - 規律運動：<strong>每週至少進行 150 分鐘</strong>的<strong>中等強度有氧運動</strong>，例如快走、慢跑或游泳，能有效改善胰島素阻抗。
 - 藥物治療新進展
   - 對於肝臟發炎且合併中度至晚期纖維化（MASH 伴 F2-F3 纖維化）的患者，醫學界迎來了重大突破。美國 FDA 已於 2024 年核准第一個 MASLD 治療藥物<strong>Resmetirom（甲狀腺素受體 beta選擇性激動劑）</strong>。
-  - 該藥物旨在減少肝臟脂肪堆積、改善發炎和纖維化。此外，醫師也會積極使用<strong>GLP-1/GIP 受體激動劑</strong>等藥物，以全面管理血糖、體重和心血管共病症。<<[減重新藥來襲，雙重腸泌素Tirzepatide (Mounjaro)](https://vocus.cc/article/676b5f95fd89780001a6b6bb)>>
+  - 該藥物旨在減少肝臟脂肪堆積、改善發炎和纖維化。此外，醫師也會積極使用<strong>GLP-1/GIP 受體激動劑</strong>等藥物，以全面管理血糖、體重和心血管共病症。<<[減重新藥來襲，雙重腸泌素Tirzepatide (Mounjaro)](/posts/2024-12-25-tirzepatide-mounjaro/)>>
 
 ### 結語
 

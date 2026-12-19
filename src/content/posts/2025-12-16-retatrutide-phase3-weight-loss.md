@@ -14,7 +14,7 @@ originalUrl: "https://vocus.cc/article/693e392efd89780001344f1c"
 
 [【2026 糖尿病照護全攻略】從控制目標到最新趨勢，一次看懂 ADA 最新糖尿病照護指引](/posts/2025-12-13-ada-diabetes-standards-2026/)
 
-[減重新藥來襲，雙重腸泌素Tirzepatide (Mounjaro)](https://vocus.cc/article/676b5f95fd89780001a6b6bb)
+[減重新藥來襲，雙重腸泌素Tirzepatide (Mounjaro)](/posts/2024-12-25-tirzepatide-mounjaro/)
 
 ---
 

@@ -8,7 +8,7 @@ medical: true
 originalUrl: "https://vocus.cc/article/6a0d440dfd897800017e0336"
 ---
 
-之前和大家聊過<<[念書筆記：多囊性卵巢症候群](https://vocus.cc/article/6762791efd89780001e7033a)>>，今天要帶給大家一個 2026 年最新的共識報告，國際權威醫學期刊《刺胳針》（The Lancet）最新發表指出：<strong>PCOS 已經正式更名為「多內分泌代謝卵巢症候群（Polyendocrine Metabolic Ovarian Syndrome, 簡稱 PMOS）」</strong>。
+之前和大家聊過<<[念書筆記：多囊性卵巢症候群](/posts/2024-12-19-polycystic-ovary-syndrome/)>>，今天要帶給大家一個 2026 年最新的共識報告，國際權威醫學期刊《刺胳針》（The Lancet）最新發表指出：<strong>PCOS 已經正式更名為「多內分泌代謝卵巢症候群（Polyendocrine Metabolic Ovarian Syndrome, 簡稱 PMOS）」</strong>。
 
 為什麼要改名？這個新名字對我們有什麼影響？我們來重新認識這個影響全球超過 1.7 億女性的靈魂轉折 。
 

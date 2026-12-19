@@ -14,9 +14,9 @@ originalUrl: "https://vocus.cc/article/69324238fd89780001f1e8ab"
 
 > [【醫師的減重日記】打「猛健樂」三個月瘦8公斤？真實心得與那些沒人告訴你的副作用](https://vocus.cc/article/692e4dd9fd89780001eb6308)
 
-> [減重新藥來襲，雙重腸泌素Tirzepatide (Mounjaro)](https://vocus.cc/article/676b5f95fd89780001a6b6bb)
+> [減重新藥來襲，雙重腸泌素Tirzepatide (Mounjaro)](/posts/2024-12-25-tirzepatide-mounjaro/)
 
-> [念書筆記：肥胖症與現代治療](https://vocus.cc/article/676b5f95fd89780001a6b6bb)
+> [念書筆記：肥胖症與現代治療](/posts/2024-12-25-tirzepatide-mounjaro/)
 
 就在 2025年12月1日，<strong>世界衛生組織（WHO）</strong>發布了全球首份關於使用<strong>GLP-1 類藥物（Glucagon-Like Peptide-1） 治療肥胖的指引</strong>。這是一項具里程碑意義的發布，確認了藥物在肥胖治療中的角色，但也提出了嚴肅的警語。
 

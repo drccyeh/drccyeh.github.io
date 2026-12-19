@@ -74,7 +74,7 @@ BMI（身體質量指數）雖然是初步篩檢工具，但它有局限性。�
 
 [【WHO最新指引】減重神藥 GLP-1 是萬靈丹嗎？世界衛生組織發布首份全球使用指南](/posts/2025-12-06-who-glp1-obesity-guideline/)
 
-[減重新藥來襲，雙重腸泌素Tirzepatide (Mounjaro)](https://vocus.cc/article/676b5f95fd89780001a6b6bb)
+[減重新藥來襲，雙重腸泌素Tirzepatide (Mounjaro)](/posts/2024-12-25-tirzepatide-mounjaro/)
 
 <strong>最後，請記得：</strong>肥胖是一個複雜的醫學問題，不是你的錯。尋求專業「減重醫療團隊」（醫師、營養師、運動教練、心理師）的協助，取代指責與羞愧，才是邁向健康最有效率的路。
 
