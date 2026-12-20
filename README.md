@@ -27,6 +27,6 @@ originalUrl: https://vocus.cc/...   # 從 vocus 搬來的文章才填
 ## 指令
 - `npm install`：安裝
 - `npm run dev`：本機預覽
-- `npm run build`：建置到 `dist/`
+- `npm run build`：建置到 `dist/`，接著用 Pagefind 把文章內文做成站內搜尋索引（`dist/pagefind/`，搜尋頁在 `/search/`）
 
 `.github/workflows/deploy.yml` 會在推上 GitHub 後自動發布到 GitHub Pages。買好 drccyeh.com 後：加 `public/CNAME`（內容一行 drccyeh.com），並把 astro.config.mjs、src/consts.ts、public/robots.txt 裡的網址改回 https://drccyeh.com。

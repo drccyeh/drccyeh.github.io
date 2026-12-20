@@ -31,6 +31,11 @@ const jsonLd = {
       <p class="kicker">衛教文章</p>
       <h1>所有衛教文章</h1>
       <p class="lead">共 {posts.length} 篇，新的在前面。</p>
+      <form class="quick-search" action="/search/" method="get" role="search">
+        <label for="q" class="visually-hidden">搜尋文章</label>
+        <input id="q" name="q" type="search" placeholder="輸入關鍵字搜尋文章" />
+        <button type="submit" class="btn">搜尋</button>
+      </form>
       <ul class="chips" aria-label="分類">
         {CATEGORIES.map((c) => <li><a href={`/categories/${c.key}/`}>{c.label}</a></li>)}
       </ul>

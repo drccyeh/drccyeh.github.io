@@ -58,26 +58,26 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [websiteLd, personL
   <article class="post">
     <header class="page-head">
       <div class="wrap narrow">
-        <nav class="crumbs" aria-label="麵包屑">
+        <nav class="crumbs" aria-label="麵包屑" data-pagefind-ignore>
           <a href="/">首頁</a> / <a href={`/categories/${d.category}/`}>{categoryLabel(d.category)}</a>
         </nav>
-        <h1>{d.title}</h1>
-        <p class="byline">
+        <h1 data-pagefind-meta="title">{d.title}</h1>
+        <p class="byline" data-pagefind-ignore>
           作者：<a href="/about/" rel="author">{BYLINE}</a><br />
           發布：<time datetime={isoDate(d.pubDate)}>{fmtDate(d.pubDate)}</time>
           {d.updatedDate && <>　更新：<time datetime={isoDate(d.updatedDate)}>{fmtDate(d.updatedDate)}</time></>}
         </p>
       </div>
     </header>
-    <div class="band">
+    <div class="band" data-pagefind-body>
       <div class="wrap narrow">
         {d.placeholder && <aside class="todo" role="note"><strong>示範文章：</strong>這篇是用來看排版的假內容，正式上線前會換成你的文章。</aside>}
         <section class="summary-box" aria-labelledby="sum-h">
-          <h2 id="sum-h">重點摘要</h2>
-          <p>{d.summary}</p>
+          <h2 id="sum-h" data-pagefind-ignore>重點摘要</h2>
+          <p data-pagefind-weight="3">{d.summary}</p>
         </section>
         {toc.length > 1 && (
-          <nav class="toc" aria-label="文章目錄">
+          <nav class="toc" aria-label="文章目錄" data-pagefind-ignore>
             <h2>目錄</h2>
             <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
           </nav>
@@ -90,8 +90,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [websiteLd, personL
             <ul class="tags" aria-label="標籤">{d.tags.map((t) => <li>#{t}</li>)}</ul>
           )}
           {/* 開站（2026-12-15）前發佈的寫「原刊於」，之後的寫「同步刊於」 */}
-          {d.originalUrl && <p class="small">本文{d.pubDate >= new Date('2026-12-15') ? '同步' : '原'}刊於 vocus「家庭醫學科嘉琪醫師」：<a href={d.originalUrl}>原文連結</a>。</p>}
-          <p class="small">本文為一般健康衛教，不能取代醫師的個別診療。身體不適請就醫。</p>
+          {d.originalUrl && <p class="small" data-pagefind-ignore>本文{d.pubDate >= new Date('2026-12-15') ? '同步' : '原'}刊於 vocus「家庭醫學科嘉琪醫師」：<a href={d.originalUrl}>原文連結</a>。</p>}
+          <p class="small" data-pagefind-ignore>本文為一般健康衛教，不能取代醫師的個別診療。身體不適請就醫。</p>
         </footer>
       </div>
     </div>
