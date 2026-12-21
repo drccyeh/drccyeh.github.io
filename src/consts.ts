@@ -23,6 +23,13 @@ export const AUTHOR = {
   education: ['台北醫學大學醫學系畢業'],
   experience: ['台北慈濟醫院家庭醫學科主治醫師、總醫師及住院醫師', '馬偕紀念醫院住院醫師', '台大醫院實習醫師'],
   boardCertifications: ['家庭醫學科專科醫師', '安寧緩和醫學科專科醫師'],
+  // 證書字號與發證單位：使用者給的（2026-12-21）
+  credentialDetails: [
+    { name: '家庭醫學科專科醫師', number: '家專醫字 006756 號', issuer: '衛生福利部' },
+    { name: '安寧緩和醫學科專科醫師', number: '安醫專字九五二號', issuer: '台灣安寧緩和醫學學會' },
+  ],
+  // 社醫部介紹網頁：使用者給的（2026-12-21）
+  departmentUrl: 'https://www.tmuh.org.tw/team/medical/99/740',
   otherTraining: [
     '健檢醫師與勞工健康服務醫師訓練',
     '外國人健檢漢生病篩檢診斷訓練',

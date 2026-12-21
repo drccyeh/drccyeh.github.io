@@ -15,7 +15,12 @@ export const personLd = {
   jobTitle: AUTHOR.jobTitle,
   image: `${SITE.url}${AUTHOR.image}`,
   description: `${AUTHOR.jobTitle}，${AUTHOR.current.join('；')}。`,
-  worksFor: [org('台北醫學大學附設醫院')],
+  worksFor: [{
+    '@type': 'MedicalOrganization',
+    name: '台北醫學大學附設醫院預防醫學暨社區醫學部',
+    url: AUTHOR.departmentUrl,
+    parentOrganization: org('台北醫學大學附設醫院'),
+  }],
   affiliation: [org('中華職業醫學會')],
   alumniOf: [{ '@type': 'CollegeOrUniversity', name: '台北醫學大學' }],
   hasOccupation: {
@@ -24,10 +29,12 @@ export const personLd = {
     occupationalCategory: '家庭醫學',
     skills: AUTHOR.specialties.join('、'),
   },
-  hasCredential: AUTHOR.boardCertifications.map((c) => ({
+  hasCredential: AUTHOR.credentialDetails.map((c) => ({
     '@type': 'EducationalOccupationalCredential',
-    name: c,
+    name: c.name,
     credentialCategory: '專科醫師證書',
+    identifier: c.number,
+    recognizedBy: org(c.issuer),
   })),
   knowsAbout: AUTHOR.specialties,
   knowsLanguage: ['zh-Hant', 'en'],
