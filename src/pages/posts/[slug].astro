@@ -66,6 +66,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [websiteLd, personL
           作者：<a href="/about/" rel="author">{BYLINE}</a><br />
           發布：<time datetime={isoDate(d.pubDate)}>{fmtDate(d.pubDate)}</time>
           {d.updatedDate && <>　更新：<time datetime={isoDate(d.updatedDate)}>{fmtDate(d.updatedDate)}</time></>}
+          <span class="gc-count" data-gc-path="page" hidden>　瀏覽：<span data-gc-num></span> 次</span>
         </p>
       </div>
     </header>

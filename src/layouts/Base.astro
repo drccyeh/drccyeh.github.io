@@ -81,7 +81,27 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
           <li><a href="/llms.txt">給 AI 的網站說明</a></li>
         </ul>
         <p class="small">© {new Date().getFullYear()} 葉嘉琪醫師</p>
+        <p class="small gc-count" data-gc-path="TOTAL" hidden>全站瀏覽：<span data-gc-num></span> 次</p>
       </div>
     </footer>
+    <!-- GoatCounter 公開計數器：只在正式網站讀數字；讀不到就維持隱藏，不顯示錯誤 -->
+    <script is:inline>
+      (() => {
+        if (location.hostname !== 'drccyeh.com') return;
+        document.querySelectorAll('[data-gc-path]').forEach((el) => {
+          let path = 'TOTAL';
+          if (el.dataset.gcPath !== 'TOTAL') {
+            try { path = decodeURIComponent(location.pathname); } catch (e) { path = location.pathname; }
+          }
+          fetch('https://drccyeh.goatcounter.com/counter/' + encodeURIComponent(path) + '.json')
+            .then((r) => (r.ok ? r.json() : null))
+            .then((d) => {
+              const num = el.querySelector('[data-gc-num]');
+              if (d && d.count && num) { num.textContent = d.count; el.hidden = false; }
+            })
+            .catch(() => {});
+        });
+      })();
+    </script>
   </body>
 </html>
