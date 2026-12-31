@@ -50,6 +50,8 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Lora:ital,wght@1,600&display=swap" rel="stylesheet" />
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <!-- GoatCounter 瀏覽量統計（不用 Cookie）：https://drccyeh.goatcounter.com -->
+    <script is:inline data-goatcounter="https://drccyeh.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">跳到主要內容</a>
